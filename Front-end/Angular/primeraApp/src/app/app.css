@@ -1,0 +1,33 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+app-menu {
+    width: 100%;
+    border-color: black;
+    border: 1px solid;
+}
+
+app-banner {
+    width: 100%;
+    background-color: rgb(194, 194, 95);
+}
+
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: rgb(85, 85, 218);
+}
+
+
+app-footer {
+    width: 100%;
+    margin-top: auto;
+    background-color: rgb(207, 75, 75);
+}
